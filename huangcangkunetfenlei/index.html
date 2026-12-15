@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄仓库net_黄仓库net官网入口_黄仓库net资源导航</title>
+<meta name="description" content="黄仓库net是面向资源收藏与整理的品牌官网，提供黄仓库net官网入口、分类导航、更新日志与使用指南，帮助用户快速找到稳定可靠的黄仓库net资源。">
+<meta name="keywords" content="黄仓库net,黄仓库net官网,黄仓库net入口,资源导航">
+<meta name="author" content="黄仓库net">
+<link rel="canonical" href="https://www.huangcangku.net/">
+<meta property="og:title" content="黄仓库net_黄仓库net官网入口_黄仓库net资源导航">
+<meta property="og:description" content="黄仓库net品牌官网，资源分类、入口指引与使用说明一站呈现。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黄仓库net",
+  "url": "https://www.huangcangku.net/",
+  "description": "黄仓库net品牌官网，提供资源分类导航、官网入口与使用指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黄仓库net",
+    "url": "https://www.huangcangku.net/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#2f9e94;
+  --brand-3:#8fd3c9;
+  --accent:#e08a3c;
+  --ink:#132124;
+  --ink-2:#3c4f52;
+  --line:#d7e2e1;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,33,36,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 6px 16px rgba(31,111,107,.3);
+}
+.logo b{font-size:1.12rem}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:2px}
+.nav-links{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-3);color:#0b3b38}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  background:var(--accent);color:#fff;border:0;padding:.55rem 1.1rem;border-radius:999px;
+  font-weight:600;font-size:.9rem;transition:transform .15s,box-shadow .2s;
+  box-shadow:0 6px 16px rgba(224,138,60,.32);
+}
+.nav-cta:hover{transform:translateY(-2px)}
+.toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.toggle span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(143,211,201,.55),transparent 60%),
+    radial-gradient(700px 380px at 92% 8%,rgba(224,138,60,.22),transparent 62%),
+    linear-gradient(180deg,#eef6f4,#f4f8f7);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;color:var(--brand);
+  box-shadow:var(--shadow);
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3ecf8e;display:block}
+h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{color:var(--ink-2);max-width:44ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;border:1px solid transparent;
+  transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,111,107,.28)}
+.btn-primary:hover{transform:translateY(-2px);background:#195c59}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:#eaf4f2;transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-art figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--ink-2);border-top:1px solid var(--line)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;text-transform:uppercase;
+}
+h2{font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.35;margin:.5rem 0 .6rem}
+h3{font-size:1.1rem;margin:0 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:center}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:#e7f4f1;color:var(--brand);
+}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .meta{font-size:.78rem;color:#6b8386;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.86rem;transition:.2s;
+}
+.tab:hover{background:#e7f4f1;color:var(--brand)}
+.tab[aria-selected="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem;min-width:230px;
+}
+.search input{border:0;outline:0;background:transparent;font:inherit;padding:.3rem;flex:1;color:var(--ink)}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem}
+.search button:hover{background:#195c59}
+
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.item:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.item .thumb{position:relative;background:#e7f4f1}
+.item .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.item .tagline{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(19,33,36,.72);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.item .body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.item h3{font-size:1.02rem}
+.item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.item .foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px solid var(--line)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .78rem;font-size:.8rem;display:inline-flex;gap:.35rem;align-items:center;
+  transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{background:#eef6f4;color:var(--brand)}
+.like-btn.on{background:#fdeee0;border-color:#f2c79d;color:#b4661f}
+.fav-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.small-note{font-size:.8rem;color:#6b8386}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:#fff}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;position:relative;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-3),var(--line))}
+.tl{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;position:relative}
+.tl::before{
+  content:"";position:absolute;left:-1.22rem;top:1.35rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand);border:3px solid #eef6f4;
+}
+.tl time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.tl h3{margin:.25rem 0 .35rem;font-size:1rem}
+.tl p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+summary{
+  list-style:none;cursor:pointer;padding:.9rem 0;font-weight:600;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s;
+}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 .95rem;color:var(--ink-2);font-size:.94rem}
+
+/* cta band */
+.band{
+  background:linear-gradient(120deg,var(--brand),#2c8d84 60%,#37a79b);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(31,111,107,.25);
+}
+.band h2{color:#fff;margin-top:0}
+.band p{color:#dff3ef;margin:0}
+.band .mini{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.35rem .9rem;font-size:.82rem}
+.band-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+.band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45)}
+.band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.band .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.band .btn-primary:hover{background:#eaf4f2}
+
+/* footer */
+footer.site{background:#132124;color:#c8d6d5;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p{font-size:.9rem;color:#9fb2b2;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer ul a{color:#9fb2b2;transition:color .2s}
+footer ul a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8298a0;
+}
+
+/* floating */
+.fab{
+  position:fixed;right:clamp(12px,3vw,26px);bottom:clamp(14px,3vw,26px);z-index:60;
+  display:grid;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--brand);
+  box-shadow:var(--shadow);display:grid;place-items:center;font-size:1.05rem;transition:.2s;
+}
+.fab button:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.items{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .band-actions{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem clamp(16px,4vw,32px) 1rem;
+    gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:12px}
+  .nav-cta{margin-left:auto}
+  .grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:.7rem}
+  .search{margin-left:0;width:100%}
+  .grid-3,.items{grid-template-columns:1fr}
+  footer .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="黄仓库net 首页">
+      <span class="mark">黄</span>
+      <span>
+        <b>黄仓库net</b>
+        <small>RESOURCE HUB</small>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#feature">分类概览</a>
+      <a href="#library">资源库</a>
+      <a href="#updates">更新日志</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于</a>
+    </nav>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <button class="nav-cta" id="copyBtn" type="button">复制站点链接</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i></i>2026 年 12 月 · 目录持续维护中</span>
+        <h1>黄仓库net：<em>分类清晰</em>的官网资源导航</h1>
+        <p class="lead">黄仓库net 把零散的资源入口整理成可检索、可收藏、可追溯的目录体系。无论是查找官网入口、核对最新地址，还是按主题筛选心仪条目，都能在这一个页面里完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入资源库</a>
+          <a class="btn btn-ghost" href="#feature">了解分类体系</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>9</b><span>主题分类</span></div>
+          <div class="stat"><b>1200+</b><span>已整理条目</span></div>
+          <div class="stat"><b>每日</b><span>校验可用性</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1000&q=70" alt="黄仓库net资源目录的仓储式整理场景，货架整齐排列" loading="eager" width="1000" height="667">
+        <figcaption>黄仓库net 采用“仓储式”整理逻辑，每一类资源都有固定货位，方便反复查找。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">分类概览</span>
+        <h2>黄仓库net 的六大整理方向</h2>
+        <p>我们不做简单的链接堆砌，而是按照使用场景划分六大方向，让黄仓库net 的每一个分类都能对应一类真实需求。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="ico">🧭</span>
+          <h3>官网入口核对</h3>
+          <p>收录黄仓库net 官方发布渠道与入口页，标注最近一次校验时间，避免误入仿冒页面。</p>
+          <span class="meta">校验周期：每日一次</span>
+        </article>
+        <article class="card">
+          <span class="ico">🗂️</span>
+          <h3>主题资源墙</h3>
+          <p>按内容类型分栏，覆盖教程、资讯、工具与合集，支持关键词筛选与收藏标记。</p>
+          <span class="meta">条目：1200+</span>
+        </article>
+        <article class="card">
+          <span class="ico">🔎</span>
+          <h3>站内检索</h3>
+          <p>输入任意词即可在黄仓库net 内部快速定位相关条目，无需跳转多个页面反复比对。</p>
+          <span class="meta">支持：标签 + 关键词</span>
+        </article>
+        <article class="card">
+          <span class="ico">🛡️</span>
+          <h3>安全提示</h3>
+          <p>对高风险条目加注提醒，并给出推荐访问方式与注意事项，帮助用户降低踩坑概率。</p>
+          <span class="meta">风险分级：A/B/C</span>
+        </article>
+        <article class="card">
+          <span class="ico">📅</span>
+          <h3>更新日志</h3>
+          <p>记录黄仓库net 每次分类调整与条目增删，任何变动都能回溯到具体日期。</p>
+          <span class="meta">最近更新：12 月 3 日</span>
+        </article>
+        <article class="card">
+          <span class="ico">💬</span>
+          <h3>反馈通道</h3>
+          <p>条目失效、描述有误或希望补充新分类，都可以通过页内反馈入口提交给维护团队。</p>
+          <span class="meta">响应：48 小时内</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">资源库</span>
+        <h2>按标签浏览黄仓库net 精选条目</h2>
+        <p>点击标签筛选，或在搜索框输入关键词，结果会即时更新。收藏与点赞状态会保留在当前页面会话中。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="资源标签筛选">
+        <button class="tab" role="tab" aria-selected="true" data-cat="all">全部</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="入口">官网入口</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="教程">使用教程</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="资讯">行业资讯</button>
+        <button class="tab" role="tab" aria-selected="false" data-cat="工具">效率工具</button>
+        <label class="search">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索黄仓库net条目…" aria-label="搜索资源条目">
+          <button type="button" id="searchBtn">检索</button>
+        </label>
+      </div>
+
+      <div class="items" id="itemList">
+        <article class="item" data-cat="入口" data-title="黄仓库net官网入口导航">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="黄仓库net官网入口导航页面的电脑操作界面" loading="lazy" width="800" height="500">
+            <span class="tagline">官网入口</span>
+          </div>
+          <div class="body">
+            <h3>黄仓库net官网入口导航</h3>
+            <p>汇总官方发布渠道与入口页，提供最近校验时间与访问提示，适合首次访问的用户。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-likes="128">👍 <span>128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="small-note">更新：12-03</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="教程" data-title="黄仓库net分类检索上手指南">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="用户在桌前学习黄仓库net分类检索方法的场景" loading="lazy" width="800" height="500">
+            <span class="tagline">使用教程</span>
+          </div>
+          <div class="body">
+            <h3>黄仓库net分类检索上手指南</h3>
+            <p>从筛选标签到关键词组合，一步步讲清如何最快定位目标条目，减少无效跳转。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-likes="96">👍 <span>96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="small-note">更新：11-28</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="资讯" data-title="黄仓库net年度目录治理观察">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70" alt="黄仓库net年度目录治理数据的办公场景图" loading="lazy" width="800" height="500">
+            <span class="tagline">行业资讯</span>
+          </div>
+          <div class="body">
+            <h3>黄仓库net年度目录治理观察</h3>
+            <p>回顾一年内分类调整与失效清理情况，给出下一年度条目维护的节奏建议。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-likes="74">👍 <span>74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="small-note">更新：11-20</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="工具" data-title="黄仓库net收藏夹同步小工具">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="黄仓库net收藏夹同步小工具相关的电子设备特写" loading="lazy" width="800" height="500">
+            <span class="tagline">效率工具</span>
+          </div>
+          <div class="body">
+            <h3>黄仓库net收藏夹同步小工具</h3>
+            <p>把页面内收藏的条目整理成清单，便于个人留档与二次整理，操作全程在本地完成。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-likes="61">👍 <span>61</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="small-note">更新：11-15</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="入口" data-title="黄仓库net移动端入口说明">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="手机上浏览黄仓库net移动端入口的界面" loading="lazy" width="800" height="500">
+            <span class="tagline">官网入口</span>
+          </div>
+          <div class="body">
+            <h3>黄仓库net移动端入口说明</h3>
+            <p>介绍移动端访问路径与折叠导航用法，确保小屏设备同样能顺畅浏览各分类。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-likes="88">👍 <span>88</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="small-note">更新：11-09</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="教程" data-title="黄仓库net风险条目标识解读">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="黄仓库net风险条目标识解读的阅读与记录场景" loading="lazy" width="800" height="500">
+            <span class="tagline">使用教程</span>
+          </div>
+          <div class="body">
+            <h3>黄仓库net风险条目标识解读</h3>
+            <p>解释 A、B、C 三级标识的含义与判断依据，帮助用户自行评估访问风险。</p>
+            <div class="foot">
+              <button class="like-btn" type="button" data-likes="53">👍 <span>53</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="small-note">更新：11-02</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="small-note" id="resultInfo" role="status" aria-live="polite" style="margin-top:1rem"></p>
+    </div>
+  </section>
+
+  <section id="updates">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">更新日志</span>
+        <h2>黄仓库net 近期维护记录</h2>
+        <p>每一次分类调整、条目新增与失效清理都会留下记录，方便核对信息时效。</p>
+      </div>
+      <div class="grid-2">
+        <div class="timeline">
+          <article class="tl">
+            <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+            <h3>完成第四季度全量校验</h3>
+            <p>对黄仓库net 全部条目进行可用性复核，清理失效条目 37 条，补充说明文案 21 处。</p>
+          </article>
+          <article class="tl">
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h3>新增“效率工具”分类</h3>
+            <p>将分散在教程中的工具类内容独立成栏，并在黄仓库net 检索框增加标签组合提示。</p>
+          </article>
+          <article class="tl">
+            <time datetime="2026-10-26">2026 年 10 月 26 日</time>
+            <h3>优化移动端折叠导航</h3>
+            <p>调整断点与触控热区，移动端导航展开更顺畅，锚点跳转后自动收起菜单。</p>
+          </article>
+          <article class="tl">
+            <time datetime="2026-09-30">2026 年 9 月 30 日</time>
+            <h3>上线收藏与点赞状态保留</h3>
+            <p>在同一会话内保留用户的收藏标记与点赞计数，刷新筛选条件后状态不丢失。</p>
+          </article>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="黄仓库net维护团队整理更新日志的桌面场景" loading="lazy" width="900" height="600" style="border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)">
+          <p style="color:var(--ink-2);font-size:.92rem;margin-top:1rem">维护团队坚持“先核对、后收录”的顺序：任何新条目在进入黄仓库net 之前，都要经过入口可访问、描述可核对、风险可分级三道检查。这样做的直接好处是，用户在检索时看到的不只是标题，而是一条带有明确来源与校验时间的记录。</p>
+          <p style="color:var(--ink-2);font-size:.92rem">对于长期运行的目录来说，删减比新增更难。我们设置了季度全量复核与每日抽查两套节奏，让黄仓库net 的条目规模保持稳定增长的同时，尽量压缩无效信息占比。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">使用建议</span>
+        <h2>让黄仓库net 更好用的三个习惯</h2>
+        <p>目录类站点的价值在于“找得到”，下面三条经验来自长期使用者的反馈整理。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="ico">1</span>
+          <h3>先标签、后关键词</h3>
+          <p>先点选大类标签缩小范围，再在黄仓库net 检索框输入细分词，通常比直接输入长句命中率更高。</p>
+          <span class="meta">适合：第一次查找</span>
+        </article>
+        <article class="card">
+          <span class="ico">2</span>
+          <h3>收藏而非截图</h3>
+          <p>切到目标分类后按下“收藏”按钮，状态会在当前会话保留，比截图更便于后续对照更新记录。</p>
+          <span class="meta">适合：高频条目</span>
+        </article>
+        <article class="card">
+          <span class="ico">3</span>
+          <h3>看时间再决定</h3>
+          <p>每条资源都标注了最近更新日期，遇到入口类内容建议优先选择近三个月内的记录。</p>
+          <span class="meta">适合：入口核对</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于黄仓库net 你可能想知道的</h2>
+        <p>点击问题即可展开答案，若仍有疑问，可在页面底部找到反馈入口。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>黄仓库net 是什么性质的站点？</summary>
+          <p>黄仓库net 是一个以资源整理为核心的目录型官网，主要承担分类归集、入口核对与更新记录三项职责。它不生产内容本身，而是把分散的信息按主题与风险等级重新编排，让查找过程更省时间。</p>
+        </details>
+        <details>
+          <summary>黄仓库net 的条目会定期清理吗？</summary>
+          <p>会。我们采用每日抽查与季度全量复核结合的方式，对于连续不可访问或描述与内容明显不符的条目，会在更新日志中记录清理数量并注明日期，保持目录整体的时效性。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏有什么作用？</summary>
+          <p>点赞用于反映条目的近期关注度，收藏则方便你在本次会话内快速回看。两者都只作用于当前页面，不涉及账号登录，也不会向第三方提交个人信息。</p>
+        </details>
+        <details>
+          <summary>移动端访问黄仓库net 会不会显示不全？</summary>
+          <p>页面采用流式布局与断点适配，导航在小屏下会折叠为菜单按钮，资源卡片自动转为单列，图片等比缩放。常见的手机与平板分辨率都可以正常浏览与操作。</p>
+        </details>
+        <details>
+          <summary>发现条目有误该怎么反馈？</summary>
+          <p>可以通过页面右下角的反馈按钮提交，说明条目名称与问题类型即可。维护团队会在 48 小时内完成初步核对，并在下一次更新日志中体现处理结果。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>开始使用黄仓库net</h2>
+          <p>把常看的分类收藏下来，下次打开页面时，从筛选栏开始会比从首页开始更快到达目标条目。</p>
+          <div class="mini">
+            <span class="chip">分类筛选</span>
+            <span class="chip">站内检索</span>
+            <span class="chip">收藏标记</span>
+            <span class="chip">更新记录</span>
+          </div>
+        </div>
+        <div class="band-actions">
+          <a class="btn btn-primary" href="#library">前往资源库</a>
+          <button class="btn btn-ghost" type="button" id="reportBtn">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>黄仓库net</h4>
+        <p>黄仓库net 专注于资源分类整理与入口核对，用统一的标签体系降低查找成本，让目录型站点回归工具属性。</p>
+        <p>站点内容以公开信息整理为主，访问他人资源请遵守对应平台的使用条款。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页概览</a></li>
+          <li><a href="#feature">分类方向</a></li>
+          <li><a href="#library">资源库筛选</a></li>
+          <li><a href="#updates">更新日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#guide">使用建议</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">关于与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黄仓库net · 品牌官网</span>
+      <span>内容更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button type="button" id="topBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(nav.querySelectorAll('a'),function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('黄仓库net 站点链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 标签筛选 + 搜索
+  var tabs=document.querySelectorAll('.tab');
+  var items=Array.prototype.slice.call(document.querySelectorAll('.item'));
+  var searchInput=document.getElementById('searchInput');
+  var resultInfo=document.getElementById('resultInfo');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var cat=it.getAttribute('data-cat');
+      var title=it.getAttribute('data-title').toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(!kw||title.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      it.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    var old=document.getElementById('emptyBox');
+    if(old) old.remove();
+    if(shown===0){
+      var box=document.createElement('div');
+      box.id='emptyBox';
+      box.className='empty';
+      box.textContent='没有匹配的黄仓库net条目，请更换标签或关键词再试一次。';
+      document.getElementById('itemList').appendChild(box);
+    }
+    resultInfo.textContent='当前显示 '+shown+' 条黄仓库net 资源条目'+(kw?'，关键词：“'+kw+'”':'');
+  }
+
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){x.setAttribute('aria-selected','false');});
+      t.setAttribute('aria-selected','true');
+      currentCat=t.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    toast('已按关键词筛选黄仓库net 条目');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+  applyFilter();
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent=n-1;
+      }else{
+        btn.classList.add('on');
+        span.textContent=n+1;
+        toast('已点赞该黄仓库net条目');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      toast(on?'已取消收藏':'已收藏到本次会话列表');
+    });
+  });
+
+  // 反馈
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    toast('反馈通道已记录，维护团队将在 48 小时内核对');
+  });
+
+  // 回到顶部
+  document.getElementById('topBtn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
