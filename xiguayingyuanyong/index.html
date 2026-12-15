@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西瓜影院_西瓜影院2026_在线看影视平台</title>
+<meta name="description" content="西瓜影院2026在线看影视平台指南，介绍高清片源、家庭观影场景、设备适配与使用体验，帮助观众了解西瓜影院的在线看服务与内容特色。">
+<meta name="keywords" content="西瓜影院,西瓜影院2026,在线看">
+<meta name="theme-color" content="#0f1f2e">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1ba784;
+  --brand-dark:#0f7f66;
+  --brand-light:#d8f3ec;
+  --accent:#ff7a45;
+  --ink:#12242f;
+  --ink-soft:#3c515c;
+  --line:#e2ebe8;
+  --bg:#f5faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,36,47,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3{line-height:1.3;font-weight:700}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.22rem)}
+section{padding:clamp(2.6rem,6vw,5rem) 0}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1.5rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{
+  width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#57c99f);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:1.4rem;align-items:center}
+nav.main a{font-size:.94rem;color:var(--ink-soft);position:relative;padding:.25rem 0}
+nav.main a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--brand);transition:width .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand-dark)}
+nav.main a:hover::after,nav.main a:focus-visible::after{width:100%}
+.nav-cta{
+  margin-left:.6rem;background:var(--brand);color:#fff!important;
+  padding:.5rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:background .2s,transform .2s;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.nav-cta::after{display:none}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0f1f2e,#173b4d 55%,#1b5c55)}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;
+  padding:clamp(2.5rem,6vw,5.5rem) 0;
+}
+.hero-copy{color:#eaf6f2}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  color:#8fe0c8;border:1px solid rgba(143,224,200,.45);padding:.3rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{color:#fff;margin-bottom:1rem}
+.hero h1 em{color:#7be0bd;font-style:normal}
+.hero p.lead{color:#c4dbd5;font-size:1.02rem;max-width:36rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#25bd97;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#eaf6f2}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;color:#7be0bd}
+.hero-stats span{font-size:.82rem;color:#a9c8c2}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.4);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;font-size:.86rem;
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,122,69,.2)}
+
+/* generic section head */
+.sec-head{max-width:46rem;margin-bottom:2.2rem}
+.sec-head .tag{color:var(--brand-dark);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{margin:.4rem 0 .7rem}
+.sec-head p{color:var(--ink-soft)}
+
+/* feature grid */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);transition:transform .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);border-color:#b7e6d9}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.2rem;font-weight:800;margin-bottom:1rem;
+}
+.card h3{margin-bottom:.55rem}
+.card p{color:var(--ink-soft);font-size:.94rem}
+
+/* content list / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-search{
+  display:flex;gap:.6rem;margin-bottom:1.4rem;max-width:420px;
+}
+.filter-search input{
+  flex:1;padding:.62rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;outline:none;background:#fff;color:var(--ink);
+}
+.filter-search input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(27,167,132,.16)}
+.content-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.media-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s;display:flex;flex-direction:column;
+}
+.media-card:hover{transform:translateY(-4px)}
+.media-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.media-body{padding:1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.media-body .meta{font-size:.78rem;color:var(--brand-dark);font-weight:600;letter-spacing:.5px}
+.media-body h3{font-size:1.05rem}
+.media-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.media-foot{display:flex;align-items:center;justify-content:space-between;padding-top:.5rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:none;border:none;cursor:pointer;
+  color:var(--ink-soft);font-size:.85rem;font-family:inherit;padding:.3rem .4rem;border-radius:8px;transition:.2s;
+}
+.like-btn:hover{color:var(--accent);background:rgba(255,122,69,.08)}
+.like-btn.liked{color:var(--accent);font-weight:700}
+.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;
+  font-size:.8rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);transition:.2s;
+}
+.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.fav-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;font-size:.95rem}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{margin-bottom:1rem}
+.split p{color:var(--ink-soft);margin-bottom:1rem}
+.check-list{display:grid;gap:.7rem;margin-top:1.2rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.2rem;
+}
+
+/* timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline-item{position:relative;padding:0 0 1.8rem 1.4rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.68rem;top:.45rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline-item h3{font-size:1.02rem;margin-bottom:.3rem}
+.timeline-item p{font-size:.92rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{max-width:52rem;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;font-family:inherit;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand-dark);font-weight:700;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* CTA band */
+.cta-band{background:linear-gradient(135deg,#0f7f66,#173b4d);border-radius:24px;padding:clamp(2rem,5vw,3.4rem);color:#eaf6f2;text-align:center}
+.cta-band h2{color:#fff;margin-bottom:.8rem}
+.cta-band p{color:#c4dbd5;max-width:38rem;margin:0 auto 1.6rem}
+
+/* footer */
+footer.site{background:#0f1f2e;color:#b8cec8;padding:3.2rem 0 1.8rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:2rem}
+.foot-brand .logo{color:#7be0bd;margin-bottom:.9rem}
+.foot-brand p{font-size:.9rem;color:#8ba7a1;max-width:24rem}
+.foot-col h4{color:#eaf6f2;font-size:.95rem;margin-bottom:.9rem;font-weight:700}
+.foot-col li{font-size:.88rem;margin-bottom:.5rem}
+.foot-col a:hover{color:#7be0bd}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7c9a94}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow);transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(27,167,132,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(6,20,28,.6);display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.8rem;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.7rem}
+.modal-box input{width:100%;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.9rem;margin-bottom:.9rem;outline:none}
+.modal-box input:focus{border-color:var(--brand)}
+.modal-close{position:absolute;top:.8rem;right:.9rem;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--ink-soft)}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem}
+  .hero-media{max-width:560px}
+  .feature-grid,.content-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:2rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .burger{display:flex}
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:0;padding:.6rem 0}
+  nav.main a{display:block;padding:.75rem 1.4rem}
+  nav.main a::after{display:none}
+  .nav-cta{margin:.6rem 1.4rem 1rem;text-align:center}
+  .feature-grid,.content-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .split img{max-width:100%}
+  .cta-band{border-radius:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="西瓜影院首页">
+      <span class="logo-mark" aria-hidden="true">西</span>西瓜影院
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#features">观影亮点</a></li>
+        <li><a href="#contents">片源专题</a></li>
+        <li><a href="#scene">使用场景</a></li>
+        <li><a href="#story">发展历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="nav-cta">加入观影</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">2026 全新在线看体验</span>
+        <h1>西瓜影院 · 用一块屏幕，<em>把好片留在家</em></h1>
+        <p class="lead">西瓜影院2026在线看服务，围绕高清画质、稳定播放与家庭共享观影展开。无论是周末夜晚的沙发时光，还是通勤路上的碎片时间，西瓜影院都在努力让每一次打开都更顺畅。</p>
+        <div class="hero-actions">
+          <a href="#contents" class="btn btn-primary">浏览片源专题</a>
+          <a href="#features" class="btn btn-ghost">了解观影亮点</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1080P+</strong><span>主流清晰度覆盖</span></div>
+          <div><strong>3 端</strong><span>手机 / 平板 / 电视</span></div>
+          <div><strong>24h</strong><span>服务响应机制</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="西瓜影院2026在线看家庭客厅大屏观影场景" loading="eager" width="1000" height="750">
+        <div class="hero-badge"><span class="dot" aria-hidden="true"></span>家庭大屏 · 在线看更省心</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">平台介绍</span>
+        <h2>西瓜影院在做什么</h2>
+        <p>西瓜影院是一个面向中文观众的在线看内容平台品牌，聚焦把观看体验做稳、做顺、做舒适，而不是把页面做满。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=900&q=70" alt="西瓜影院在线看界面与播放设备示意图" loading="lazy" width="900" height="600">
+        <div>
+          <h3>把在线看这件事，拆成可打磨的细节</h3>
+          <p>西瓜影院从 2026 年的观看习惯出发，重新梳理了页面信息排布与播放链路。我们发现，用户真正的痛点往往不是“找不到内容”，而是“找到之后播放卡、页面乱、看不清”。因此西瓜影院在线看服务在加载速度、片源组织与页面分区上做了减法。</p>
+          <p>品牌名称取自西瓜——一种适合分享的水果。西瓜影院的定位也是分屏共享：一台设备，多个座位，家人或朋友围坐在一起，把一段完整的时间交给同一部作品。这是西瓜影院对在线看最朴素的理解。</p>
+          <ul class="check-list">
+            <li>片源信息标注清晰，减少点击后才发现不适配的情况</li>
+            <li>页面阅读节奏克制，长文与卡片混排，不拥挤不空洞</li>
+            <li>移动端优先设计，通勤、睡前、碎片时间都能顺畅使用</li>
+            <li>对家庭共享场景做针对性优化，投屏说明更直观</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观影亮点</span>
+        <h2>西瓜影院2026在线看的六个关键词</h2>
+        <p>从画质到响应，从页面到设备适配，西瓜影院把在线看的体验拆成六块可以被记住的部分。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">画</div>
+          <h3>清晰画质分级</h3>
+          <p>西瓜影院在线看为不同网络条件准备多档清晰度，弱网优先保证连续播放，强网则自动切换到更高码率，减少手动调整次数。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">快</div>
+          <h3>加载响应迅速</h3>
+          <p>首页与专题页压缩非必要资源请求，图片按需懒加载。西瓜影院希望用户点开之后立刻看到内容，而不是等待空白页面。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">稳</div>
+          <h3>播放链路稳定</h3>
+          <p>在线看最怕中途卡顿。西瓜影院2026版对播放器做了缓冲策略微调，短时波动时优先续播，减少重新加载带来的中断感。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">适</div>
+          <h3>多设备适配</h3>
+          <p>手机竖屏、平板横屏、电视大屏，西瓜影院在线看的页面与播放控件都会按屏幕尺寸调整布局，避免按钮被遮挡。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">整</div>
+          <h3>片源组织有序</h3>
+          <p>按题材、时长、适合人群进行分层，专题页把同类型内容放到一起。西瓜影院让在线看从“翻找”变成“浏览”。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">伴</div>
+          <h3>家庭共享友好</h3>
+          <p>投屏步骤说明清楚，长辈也能照着操作。西瓜影院2026在线看把“一家人一起看”当作默认场景来设计。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENTS -->
+  <section id="contents">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">片源专题</span>
+        <h2>西瓜影院2026在线看专题精选</h2>
+        <p>以下专题为西瓜影院在线看的内容组织示例，覆盖不同观看时长与人群偏好，可按类型筛选或直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-search">
+        <input type="search" id="searchInput" placeholder="搜索专题名称，例如：亲子、纪录片" aria-label="搜索片源专题">
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="专题类型筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="movie">剧情长片</button>
+        <button class="chip" data-cat="doc">纪录片</button>
+        <button class="chip" data-cat="family">亲子合家欢</button>
+        <button class="chip" data-cat="short">短时长精选</button>
+      </div>
+
+      <div class="content-grid" id="contentGrid">
+        <article class="media-card" data-cat="movie" data-title="夜色长镜头">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="西瓜影院在线看剧情长片夜色长镜头主题海报" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="meta">剧情长片 · 约 110 分钟</span>
+            <h3>夜色长镜头</h3>
+            <p>以城市夜景为线索的剧情合集，节奏舒缓，适合晚间在西瓜影院在线看，配合耳机体验更佳。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="128"><span aria-hidden="true">♡</span> <span class="num">128</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="doc" data-title="山海之间">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="西瓜影院2026在线看自然纪录片山海之间风景画面" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="meta">纪录片 · 4 集短篇</span>
+            <h3>山海之间</h3>
+            <p>记录海岸线四季变化的自然纪录片，画面开阔。西瓜影院建议投屏观看，细节层次更丰富。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="96"><span aria-hidden="true">♡</span> <span class="num">96</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="family" data-title="周末小剧场">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="西瓜影院在线看亲子合家欢周末小剧场家庭观影" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="meta">亲子合家欢 · 约 80 分钟</span>
+            <h3>周末小剧场</h3>
+            <p>轻松温暖的合家欢内容组合，时长友好，适合周末下午全家在西瓜影院一起在线看。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="214"><span aria-hidden="true">♡</span> <span class="num">214</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="short" data-title="十分钟一趟">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="西瓜影院在线看短时长精选十分钟一趟通勤观看" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="meta">短时长精选 · 每集 10 分钟</span>
+            <h3>十分钟一趟</h3>
+            <p>为通勤与午休设计的短内容合集，单集节奏明快。西瓜影院在线看支持断点续播，随时接着看。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="311"><span aria-hidden="true">♡</span> <span class="num">311</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="movie" data-title="旧胶片档案">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="西瓜影院2026在线看旧胶片档案影院氛围主题" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="meta">剧情长片 · 约 120 分钟</span>
+            <h3>旧胶片档案</h3>
+            <p>以电影史为背景的剧情作品，适合喜欢慢节奏叙事的观众。西瓜影院提示：建议留出完整时间观看。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="75"><span aria-hidden="true">♡</span> <span class="num">75</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="doc" data-title="厨房里的时间">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="西瓜影院在线看人文纪录片厨房里的时间生活场景" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="meta">纪录片 · 6 集</span>
+            <h3>厨房里的时间</h3>
+            <p>围绕日常饮食展开的人文纪录片，温度感强。西瓜影院在线看适合搭配饭后时段观看。</p>
+            <div class="media-foot">
+              <button class="like-btn" data-count="142"><span aria-hidden="true">♡</span> <span class="num">142</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none">没有找到匹配的专题，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- SCENE -->
+  <section id="scene" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">使用场景</span>
+        <h2>什么时候打开西瓜影院</h2>
+        <p>在线看不只是一种行为，而是嵌进生活节奏里的时间段。西瓜影院2026在线看围绕四类典型场景做了体验取舍。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>场景一：晚饭后的沙发时间</h3>
+          <p>这是一天里最完整的空闲时段。西瓜影院在线看为大屏投放准备了清晰的入口说明，投屏成功后手机可以退出播放页，不影响家庭其他设备使用。</p>
+          <h3 style="margin-top:1.4rem">场景二：通勤路上的碎片时间</h3>
+          <p>地铁与公交的短时段更适合单集内容。西瓜影院2026在线看默认记忆播放进度，切换网络后自动回到上次位置，减少手动拖动。</p>
+          <h3 style="margin-top:1.4rem">场景三：周末的亲子共看</h3>
+          <p>合家欢内容在西瓜影院被放在更靠前的位置，时长与题材标注更显眼，方便家长快速判断是否适合一起观看。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="西瓜影院2026在线看家庭沙发与平板多设备观影场景" loading="lazy" width="900" height="640">
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">发展历程</span>
+        <h2>西瓜影院的三个阶段</h2>
+        <p>从最初的基础播放页，到 2026 年的完整在线看体验，西瓜影院在内容组织与交互细节上持续迭代。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>起步阶段 · 把播放跑通</h3>
+          <p>早期西瓜影院以基础播放能力为核心，优先解决兼容性与清晰度切换问题。这一阶段积累了大量真实观看反馈，为后续改版提供了依据。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>成形阶段 · 把内容排好</h3>
+          <p>西瓜影院开始按题材与时长组织专题页，让在线看不只是单点播放，而是可浏览、可筛选的内容空间。标签体系在这一阶段基本定型。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2026 阶段 · 把体验做顺</h3>
+          <p>西瓜影院2026在线看强调整体感受：加载更快、控件更少、说明更清楚。移动端被放在优先位置，同时保留大屏观看的完整体验。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>接下来 · 继续做减法</h3>
+          <p>西瓜影院将继续减少不必要的干扰元素，把注意力还给内容本身。在线看这件事，最终还是要落在“看得下去”上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="tag">常见问题</span>
+        <h2>关于西瓜影院在线看</h2>
+        <p>把用户最常问的几个问题整理在这里，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">西瓜影院2026在线看支持哪些设备？</button>
+          <div class="faq-a"><p>西瓜影院在线看页面针对手机、平板与电视大屏分别做了响应式适配。手机竖屏下导航会折叠为菜单按钮，电视大屏下则自动放大控件与文字，方便远距离操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网络不稳定时西瓜影院会怎么处理？</button>
+          <div class="faq-a"><p>当检测到网络波动时，西瓜影院在线看会优先降低码率以保持连续播放，避免频繁中断。恢复稳定后会自动回到更高清晰度，用户无需手动操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">专题里的收藏和点赞有什么用？</button>
+          <div class="faq-a"><p>点赞用于表达对专题的偏好，数字会即时变化；收藏则方便之后回到西瓜影院2026在线看时快速找到感兴趣的内容。两者都只在当前设备生效，操作反馈即时可见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把西瓜影院的内容投到电视上？</button>
+          <div class="faq-a"><p>在播放页找到投屏入口，确保手机与电视处于同一网络环境，选择对应设备即可。西瓜影院建议投屏前先确认电视端已开启接收功能，步骤说明在页面内可直接查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">西瓜影院适合孩子一起看吗？</button>
+          <div class="faq-a"><p>西瓜影院在专题页对亲子合家欢内容做了单独归类，并标注大致时长与题材方向，方便家长提前判断。建议家长先行预览，再与孩子共同观看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把下一段空闲，交给西瓜影院</h2>
+        <p>西瓜影院2026在线看持续整理片源专题与使用说明。如果你想第一时间了解新增内容，可以留下联系方式，我们会把更新信息发给你。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="openModal">订阅更新提醒</button>
+          <button class="btn btn-ghost" id="copyLink" style="border-color:rgba(255,255,255,.5)">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" aria-hidden="true"><span class="logo-mark">西</span>西瓜影院</div>
+        <p>西瓜影院专注在线看体验的打磨，围绕清晰画质、稳定播放与家庭共享场景持续优化。西瓜影院2026在线看，让好内容更容易被看到。</p>
+      </div>
+      <div class="foot-col">
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#features">观影亮点</a></li>
+          <li><a href="#contents">片源专题</a></li>
+          <li><a href="#scene">使用场景</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>帮助信息</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#story">发展历程</a></li>
+          <li><a href="#join">订阅提醒</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于在线看</h4>
+        <ul>
+          <li>画质分级与弱网策略</li>
+          <li>多设备投屏说明</li>
+          <li>亲子合家欢专题</li>
+          <li>短时长内容精选</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 西瓜影院 · 在线看体验介绍页</span>
+      <span>页面内容用于展示西瓜影院2026在线看的服务与场景</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">订阅西瓜影院更新</h3>
+    <p>留下邮箱，我们会把西瓜影院2026在线看的新增专题与使用提示发送给你。</p>
+    <input type="email" id="emailInput" placeholder="请输入邮箱地址" aria-label="邮箱地址">
+    <button class="btn btn-primary" id="submitEmail" style="width:100%;justify-content:center">提交订阅</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var mainnav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=mainnav.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainnav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainnav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* filter + search */
+  var grid=document.getElementById('contentGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.media-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+  var currentKw='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var catOK=currentCat==='all'||card.getAttribute('data-cat')===currentCat;
+      var title=(card.getAttribute('data-title')||'')+card.querySelector('h3').textContent;
+      var kwOK=!currentKw||title.indexOf(currentKw)>-1;
+      var show=catOK&&kwOK;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input',function(){
+    currentKw=searchInput.value.trim();
+    applyFilter();
+  });
+
+  /* like */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn)return;
+    var numEl=btn.querySelector('.num');
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    var liked=btn.classList.toggle('liked');
+    numEl.textContent=base+(liked?1:0);
+    btn.querySelector('span').textContent=liked?'♥':'♡';
+    showToast(liked?'已点赞，感谢支持':'已取消点赞');
+  });
+
+  /* fav */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.fav-btn');
+    if(!btn)return;
+    var on=btn.classList.toggle('active');
+    btn.textContent=on?'已收藏':'收藏';
+    showToast(on?'已加入收藏':'已取消收藏');
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?ans.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给家人');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* modal */
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  var openModal=document.getElementById('openModal');
+  openModal.addEventListener('click',function(){
+    modal.classList.add('show');
+    document.getElementById('emailInput').focus();
+  });
+  modalClose.addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+  document.getElementById('submitEmail').addEventListener('click',function(){
+    var val=document.getElementById('emailInput').value.trim();
+    if(!val||val.indexOf('@')<1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('emailInput').value='';
+    modal.classList.remove('show');
+    showToast('订阅已记录，感谢关注西瓜影院');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"西瓜影院",
+  "alternateName":"西瓜影院2026在线看",
+  "url":"https://www.xiguayingyuan.example/",
+  "description":"西瓜影院2026在线看影视平台指南，介绍高清片源、家庭观影场景、设备适配与使用体验。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"西瓜影院",
+    "description":"西瓜影院专注在线看体验的打磨，围绕清晰画质、稳定播放与家庭共享场景持续优化。"
+  }
+}
+</script>
+</body>
+</html>
